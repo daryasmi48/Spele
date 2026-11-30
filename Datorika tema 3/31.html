@@ -24,7 +24,7 @@ img { max-width: 100%; height: auto; }
   <p id="merkis">Mērķis: nav aprēķināts</p>
   <!-- 3. UZDEVUMS: šeit zemāk pievieno jaunu <p id="merkis"> rindkopu -->
 </div>
-document.getElementById("merkis").textContent = "Līdz uzvarai vēl: " + lidzMerkim + " punkti";
+document.getElementById("50").textContent = "Līdz uzvarai vēl: " + lidzMerkim + " punkti";
 <script>
 // === 1. UZDEVUMS — MAINI ŠEIT: spēles sākuma dati ===
 const nosaukums = "Spoku mednieks";
@@ -37,6 +37,7 @@ const merkaPunkti = 40;
 punkti = punkti + 7; 
 dzivibas = dzivibas - 1;
 let lidzMerkim = merkaPunkti - punkti;
+
 
 
 // === GATAVĀ PARĀDĪŠANAS DAĻA (3. uzdevumā papildini ar mērķa rindu) ===
