@@ -24,14 +24,13 @@ img { max-width: 100%; height: auto; }
   <p id="merkis">Mērķis: nav aprēķināts</p>
   <!-- 3. UZDEVUMS: šeit zemāk pievieno jaunu <p id="merkis"> rindkopu -->
 </div>
-document.getElementById("50").textContent = "Līdz uzvarai vēl: " + lidzMerkim + " punkti";
 <script>
 // === 1. UZDEVUMS — MAINI ŠEIT: spēles sākuma dati ===
 const nosaukums = "Spoku mednieks";
 const apraksts = "Galvenais mērķis: 60 sekunžu laikā noķert vismaz 5 spokus, nepieļaujot visu 3 dzīvību zaudēšanu.";
 let punkti = 20;
 let dzivibas = 3;
-const merkaPunkti = 40;
+const merkaPunkti = 50;
 
 // === 2. UZDEVUMS — RAKSTI ŠEIT: punktu un dzīvību aprēķini ===
 punkti = punkti + 7; 
@@ -45,6 +44,7 @@ document.getElementById("nosaukums").textContent = nosaukums;
 document.getElementById("apraksts").textContent = apraksts;
 document.getElementById("punkti").textContent = "Punkti: " + punkti;
 document.getElementById("dzivibas").textContent = "Dzīvības: " + dzivibas;
+document.getElementById("merkis").textContent = "Līdz uzvarai vēl: " + lidzMerkim + " punkti";
 </script>
 </body>
 </html>
