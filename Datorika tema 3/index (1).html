@@ -20,7 +20,7 @@ img { max-width: 100%; height: auto; }
 </head>
 <body>
 <h1>Spoku medniece: Luna</h1>
-<p id="noteikumi">Noķer spokus ne vairāk kā 4 gājienos!</p>
+<p id="noteikumi">Noķer spokus ne vairāk kā 4 gājienos! Uzvara dod 1. gājienā 45 punktus, 2. gājienā 35, 3. gājienā 25, bet 4. gājienā 15 punktus.</p>
 <div class="panelis">
   <label for="vards">Spoku mednieces vārds</label>
   <input id="vards" value="Luna">
@@ -67,20 +67,21 @@ function izveleties(vieta) {
   const atlikusie = gajienuLimits - gajieni;
 
   // === 2. UZDEVUMS — PAPILDINI ŠEIT: pievieno izvēlēto vietu masīvam apmekletas ===
+  apmekletas.push(vieta);
 
   let zina = "";
 
   // === 2. UZDEVUMS — MAINI ŠEIT: punktu formula un trīs iznākumu paziņojumi ===
   if (vieta === dargumuVieta) {
-    punkti = 10;
-    zina = "Uzvara! " + speletajs + " atrada dārgumus vietā: " + vieta + "!";
+    punkti = atlikusie * 10 + 15;
+    zina = "Lieliski, " + speletajs + "! Tu atradi spoku dārgumu vietā: " + vieta + "!";
     beigas = true;
   } else if (gajieni >= gajienuLimits) {
     punkti = 0;
-    zina = "Spēle galā, " + speletajs + "! Gājieni beigušies.";
+    zina = "Ak vai, " + speletajs + "! Spoki palika nepamanīti — meklēšanas gājieni beigušies.";
     beigas = true;
   } else {
-    zina = "Šeit dārgumu nav (" + vieta + "). Atlikuši gājieni: " + atlikusie;
+    zina = "Spoku šeit nav: " + vieta + ". Turpini meklējumus — atlikuši " + atlikusie + " gājieni!";
   }
 
   document.getElementById("atbilde").textContent = zina;
